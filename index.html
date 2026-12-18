@@ -35,7 +35,8 @@ section{padding:54px 0;scroll-margin-top:18px}#top{scroll-margin-top:0}.section-
 <section id="resources"><div class="section-head"><h2>کتابخانه منابع</h2><p>چند محور پیشنهادی برای مطالعه و تمرین بیشتر</p></div><div class="resources"><div class="resource"><strong>راستی‌آزمایی</strong><p>بررسی منبع، تاریخ انتشار، شواهد و تطبیق خبر با منابع مستقل.</p></div><div class="resource"><strong>تحلیل تصویر و ویدئو</strong><p>توجه به زمینه انتشار، برش تصویر، کپشن و دست‌کاری‌های احتمالی.</p></div><div class="resource"><strong>اخلاق رسانه‌ای</strong><p>حفظ حریم خصوصی، مسئولیت بازنشر و احترام به مخاطب.</p></div></div></section>
 </main><footer><div class="wrap">رسانه عائد · ببین، تحلیل کن، آگاهانه روایت کن</div></footer>
 <script>
-document.querySelectorAll('nav a[href^="#"], .hero a[href^="#"]').forEach(link=>{link.addEventListener('click',event=>{const target=document.querySelector(link.getAttribute('href'));if(target){event.preventDefault();target.scrollIntoView({behavior:'smooth',block:'start'});history.replaceState(null,'',link.getAttribute('href'));}})});\nconst months=[
+document.querySelectorAll('nav a[href^="#"], .hero a[href^="#"]').forEach(link=>{link.addEventListener('click',event=>{const target=document.querySelector(link.getAttribute('href'));if(target){event.preventDefault();target.scrollIntoView({behavior:'smooth',block:'start'});history.replaceState(null,'',link.getAttribute('href'));}})});
+const months=[
 ["ماه اول: آشنایی با سواد رسانه‌ای",["سواد رسانه‌ای چیست؟","رسانه و زندگی روزمره","مخاطب فعال و منفعل"]],
 ["ماه دوم: شناخت پیام رسانه‌ای",["اجزای پیام رسانه‌ای","هدف و مخاطب پیام","زبان تصویر و متن"]],
 ["ماه سوم: تحلیل و تفکر انتقادی",["واقعیت و بازنمایی","چارچوب‌بندی و سوگیری","اقناع و تکنیک‌های اثرگذاری"]],
